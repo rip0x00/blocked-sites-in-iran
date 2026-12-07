@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-20T18:43:28Z",
+  "generated_at": "2026-12-07T17:23:56Z",
   "generator": "tools/update_lists.py",
   "generator_version": "2.2.0",
   "license": "Data: CC BY-NC-SA 4.0 (see DATA-LICENSE.md); Code: MIT (see LICENSE)",
   "lists": [
     {
-      "data_period": "2026-10",
-      "entries": 773,
+      "data_period": "2026-11",
+      "entries": 714,
       "file": "list.txt",
-      "last_synced": "2026-11-19",
+      "last_synced": "2026-12-07",
       "method": "Iran (IR) rows from the newest month in the dataset with >= 20 measurements and >= 50% confirmed blocking; leading www. stripped; deduplicated; sorted.",
       "source": "OONI measurements compiled by Yuix-Networks/blocked-sites-dataset",
       "source_url": "https://raw.githubusercontent.com/Yuix-Networks/blocked-sites-dataset/main/data/latest.csv",
       "status_semantics": "Confirmed blocked in Iran in the data period (OONI measurements).",
-      "sha256": "e8bdab2973ed100f5a6b2576e2fcf3c285ba111a3de08ad518209946aa78ba76",
-      "retrieved_at": "2026-11-20T17:42:45Z",
-      "source_ref": "0d4fdf728e6f28935cde37f5bb7111bd9dda6eb1"
+      "sha256": "a05c9650051a2cdc2450f97eb1c9a6c2a6dbabdbe61838438c47a5a8b4b1e29e",
+      "retrieved_at": "2026-12-07T17:23:56Z",
+      "source_ref": "a27fa8d32ffba8f16d25ac066e2e4ce65f1fce7e"
     },
     {
       "entries": 57557,
@@ -28,7 +28,7 @@
       "status_semantics": "Iran-hosted domains (official registries). Not individually tested for reachability from outside Iran.",
       "sha256": "2b9f044747816eb0ebe8e552c0b5b572e20fdf57d53f73b7a7e99830326bafb5",
       "retrieved_at": "2026-11-20T17:42:45Z",
-      "source_ref": "202611201423"
+      "source_ref": "202612061443"
     },
     {
       "entries": 605,

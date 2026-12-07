@@ -8,6 +8,11 @@ syncs are appended by `tools/update_lists.py` and the weekly workflow.
 
 <!-- new entries are inserted below this line -->
 
+## 2026-12-07 — automated sync
+
+- `list.txt`: 773 → 714 entries (+5 / −64). Source period: 2026-11.
+
+
 ## 2026-11-20 — Hardening: tests, licenses, metadata v2
 
 - `tools/update_lists.py` v2.0.0: all-or-nothing writes (all sources are

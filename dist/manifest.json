@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-20T17:43:02Z",
+  "generated_at": "2026-12-07T17:23:56Z",
   "generator": "tools/build_dist.py",
   "files": {
     "blocked-in-iran.json": {
-      "entries": 773,
-      "sha256": "5f01c08f06692e057f456f17be3ef40974cc5d94ac326795d8a8935fdb353f54",
-      "bytes": 14989
+      "entries": 714,
+      "sha256": "d9093b7d2569effaae58d84cacb540588e17311ec4e52ea87a8ed5904ca48fa7",
+      "bytes": 13897
     },
     "blocked-in-iran.csv": {
-      "entries": 773,
-      "sha256": "7a59b04968d34ecc46e587b8dea2f0eb6c3eca38f7769f35a6f2c2f0f2dd6e18",
-      "bytes": 11128
+      "entries": 714,
+      "sha256": "60f067e78d6a807e6215a8443146155044c4742dd228ea052664721487399a9f",
+      "bytes": 10331
     },
     "blocked-in-iran.adguard.txt": {
-      "entries": 773,
-      "sha256": "94dc936cae96c7acc90d13901f65d5b6c50d314476641310b5759e967aaf9c61",
-      "bytes": 13526
+      "entries": 714,
+      "sha256": "9a3d0b2b8021bea77c4472005517e256b45b8a749757472ccd0cd79d11cf9eb3",
+      "bytes": 12552
     },
     "blocked-in-iran.dnsmasq.conf": {
-      "entries": 773,
-      "sha256": "0a6205f8de595caa7a8cfa64a7d17956c116e7a44890359461341a43b204b230",
-      "bytes": 18164
+      "entries": 714,
+      "sha256": "95916dc3155716b9eef6c312e37534cf2096476975e7ab6a47d1dfa3cf85d207",
+      "bytes": 16836
     },
     "blocked-in-iran.hosts": {
-      "entries": 773,
-      "sha256": "25eb5c4fdb3547b5a72f24b229f9374a406f309991b9cab65bdcacd9e5b2adf0",
-      "bytes": 17391
+      "entries": 714,
+      "sha256": "89768fc242d1f4dcb9b36b2b33fe40b2145eeed5cdaaf6cbfc74588d4c0a32a3",
+      "bytes": 16122
     },
     "blocked-in-iran.clash.yaml": {
-      "entries": 773,
-      "sha256": "6ea7fdac61892367ec9a63f3075585df2e0b2c4f6e95faf31798d37a04fe4e4a",
-      "bytes": 26590
+      "entries": 714,
+      "sha256": "d2554eb99c57ec1a69681966d33c496d94dbd7c9443102edf4368f87ea88cfc1",
+      "bytes": 24613
     },
     "blocked-in-iran.surge.conf": {
-      "entries": 773,
-      "sha256": "536a193b331f04ec773bd9887743b902d979f8181a85ee80de221b742638e302",
-      "bytes": 22029
+      "entries": 714,
+      "sha256": "899993cdb7232339b49de432b18d2fad36cebc13fd61bdd397de9d0f20ce9d71",
+      "bytes": 20406
     },
     "blocked-in-iran.sing-box.json": {
-      "entries": 773,
-      "sha256": "3affbc6364fcb0e28858797897f5a87559c111232ebf5aa3028609687a9f52f5",
-      "bytes": 19705
+      "entries": 714,
+      "sha256": "1fbf57ebcde67c894fc3bb70a3627d7c1a91058510ccc82a7cf073a265f5f33c",
+      "bytes": 18259
     },
     "iran-hosted.json": {
       "entries": 57557,
